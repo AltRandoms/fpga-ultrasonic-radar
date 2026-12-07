@@ -1,0 +1,29 @@
+# Quartus build output
+db/
+incremental_db/
+output_files/
+simulation/
+greybox_tmp/
+hc_output/
+.qsys_edit/
+*.qws
+*.rpt
+*.summary
+*.smsg
+*.done
+*.pin
+*.jdi
+*.sld
+*.sof
+*.pof
+*.qarlog
+*.bak
+
+# ModelSim
+work/
+transcript
+*.wlf
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#57606a"/>
+    </marker>
+  </defs>
+  <rect width="900" height="470" fill="#ffffff"/>
+  <text x="450" y="34" text-anchor="middle" font-size="20" font-weight="600" fill="#1f2328">Verilog modules</text>
+
+  <!-- board inputs -->
+  <rect x="30" y="90" width="150" height="120" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+  <text x="105" y="114" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2328">Board inputs</text>
+  <text x="105" y="138" text-anchor="middle" font-size="12" fill="#57606a">CLOCK_50 (50 MHz)</text>
+  <text x="105" y="158" text-anchor="middle" font-size="12" fill="#57606a">KEY[0] reset</text>
+  <text x="105" y="178" text-anchor="middle" font-size="12" fill="#57606a">SW[2:0] lock / mute /</text>
+  <text x="105" y="194" text-anchor="middle" font-size="12" fill="#57606a">motion</text>
+
+  <rect x="30" y="250" width="150" height="70" rx="8" fill="#ddf4ff" stroke="#54aeff"/>
+  <text x="105" y="280" text-anchor="middle" font-size="14" font-weight="600" fill="#0a3069">HC-SR04</text>
+  <text x="105" y="300" text-anchor="middle" font-size="12" fill="#0a3069">ECHO in, TRIG out</text>
+
+  <!-- top module -->
+  <rect x="220" y="60" width="440" height="390" rx="10" fill="#fbfbfb" stroke="#8c959f" stroke-dasharray="6 4"/>
+  <text x="440" y="84" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">radar2.v (top level)</text>
+  <rect x="245" y="100" width="390" height="80" rx="8" fill="#fff8c5" stroke="#d4a72c"/>
+  <text x="440" y="124" text-anchor="middle" font-size="14" font-weight="600" fill="#7d4e00">Controller state machine</text>
+  <text x="440" y="144" text-anchor="middle" font-size="12" fill="#7d4e00">sweep 15–165°, median-of-3 filter, room memory,</text>
+  <text x="440" y="162" text-anchor="middle" font-size="12" fill="#7d4e00">lock-and-hold, motion detection, sweep statistics</text>
+
+  <g font-size="13" text-anchor="middle">
+    <rect x="245" y="250" width="120" height="70" rx="8" fill="#dafbe1" stroke="#4ac26b"/>
+    <text x="305" y="280" font-weight="600" fill="#116329">ultrasonic.v</text>
+    <text x="305" y="300" font-size="11" fill="#116329">pulse → cm</text>
+
+    <rect x="380" y="200" width="120" height="135" rx="8" fill="#dafbe1" stroke="#4ac26b"/>
+    <text x="440" y="226" font-weight="600" fill="#116329">lcd_radar.v</text>
+    <text x="440" y="244" font-size="11" fill="#116329">radar screen,</text>
+    <text x="440" y="259" font-size="11" fill="#116329">text, info panel</text>
+    <rect x="395" y="280" width="90" height="40" rx="6" fill="#ffffff" stroke="#4ac26b"/>
+    <text x="440" y="305" font-size="12" fill="#116329">spi_tx.v</text>
+
+    <rect x="515" y="200" width="120" height="58" rx="8" fill="#dafbe1" stroke="#4ac26b"/>
+    <text x="575" y="225" font-weight="600" fill="#116329">servo_pwm.v</text>
+    <text x="575" y="243" font-size="11" fill="#116329">50 Hz PWM</text>
+
+    <rect x="515" y="277" width="120" height="58" rx="8" fill="#dafbe1" stroke="#4ac26b"/>
+    <text x="575" y="302" font-weight="600" fill="#116329">buzzer.v</text>
+    <text x="575" y="320" font-size="11" fill="#116329">beep rate by distance</text>
+
+    <rect x="245" y="360" width="390" height="70" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+    <text x="440" y="388" font-weight="600" fill="#1f2328">Board outputs</text>
+    <text x="440" y="408" font-size="12" fill="#57606a">HEX2–0 distance · HEX6–4 angle · LEDG echo/alert · LEDR locked/muted</text>
+  </g>
+
+  <!-- outputs -->
+  <rect x="700" y="204" width="170" height="50" rx="8" fill="#ddf4ff" stroke="#54aeff"/>
+  <text x="785" y="234" text-anchor="middle" font-size="13" font-weight="600" fill="#0a3069">Servo motor</text>
+  <rect x="700" y="130" width="170" height="50" rx="8" fill="#ddf4ff" stroke="#54aeff"/>
+  <text x="785" y="160" text-anchor="middle" font-size="13" font-weight="600" fill="#0a3069">2.0" ST7789 LCD</text>
+  <rect x="700" y="281" width="170" height="50" rx="8" fill="#ddf4ff" stroke="#54aeff"/>
+  <text x="785" y="311" text-anchor="middle" font-size="13" font-weight="600" fill="#0a3069">Buzzer module</text>
+
+  <!-- arrows -->
+  <g stroke="#57606a" stroke-width="2" fill="none" marker-end="url(#a)">
+    <line x1="180" y1="150" x2="243" y2="150"/>
+    <line x1="180" y1="285" x2="243" y2="285"/>
+    <line x1="305" y1="248" x2="305" y2="182"/>
+    <line x1="440" y1="182" x2="440" y2="198"/>
+    <line x1="575" y1="182" x2="575" y2="198"/>
+    <path d="M502 267 L507 267 L507 190 L645 190 L645 155 L698 155"/>
+    <line x1="637" y1="229" x2="698" y2="229"/>
+    <line x1="637" y1="306" x2="698" y2="306"/>
+  </g>
+</svg>
